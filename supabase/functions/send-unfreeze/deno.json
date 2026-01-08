@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "strict": false
+  },
+  "imports": {
+    "std/http/server": "https://deno.land/std@0.177.0/http/server.ts"
+  }
+}
